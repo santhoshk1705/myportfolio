@@ -6,7 +6,7 @@ export default function Resume(){
 
     return <section id='resume'className='flex  flex-col bg-secondary px-5 md:flex-row'>
         <div className=' flex justify-center md:w-1/2 py-5 w-[300px]h-[300px] '>
-            <img  className='w-[300px]' src={resumeimg}/>
+            <img  className='w-[300px]' src={resumeimg }  alt=""/>
         </div>
         <div className='md:w-1/2 flex flex-row justify-center ' >
         <div className='flex flex-col justify-center '>

@@ -1,6 +1,7 @@
  import ecommerce from '../asects/Ecom.png';
  import movie from '../asects/mov.png'
  import weather from '../asects/wea.png'
+ import calculator from '../asects/calculator.jpg'
 
 export default  function Project(){
 
@@ -20,7 +21,12 @@ export default  function Project(){
                 ima:weather,
                 description:'A Weather App .Build Up USing HTML,CSS,JAVA SCRIPT ',
                 link:''
-               }
+               },
+               {
+                  ima:calculator,
+                  description:'A simple and responsive calculator web app built with HTML, CSS, and JavaScript . ',
+                  link:''
+                 }
 
             ]
          }
